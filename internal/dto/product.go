@@ -23,6 +23,7 @@ type ProductResp struct {
 	AutoStockAvailable   int64              `json:"auto_stock_available"`
 	StockStatus          string             `json:"stock_status"`
 	IsSoldOut            bool               `json:"is_sold_out"`
+	TotalSold            int64              `json:"total_sold"`
 
 	// 支付渠道限制
 	PaymentChannelIDs []uint `json:"payment_channel_ids,omitempty"`

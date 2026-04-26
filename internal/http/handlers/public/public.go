@@ -85,6 +85,7 @@ func (v *publicProductView) toProductResp() dto.ProductResp {
 		AutoStockAvailable:   v.AutoStockAvailable,
 		StockStatus:          v.StockStatus,
 		IsSoldOut:            v.IsSoldOut,
+		TotalSold:            int64(v.Product.ManualStockSold) + v.Product.AutoStockSold,
 		PaymentChannelIDs:    service.DecodeChannelIDs(v.Product.PaymentChannelIDs),
 		Category:             dto.NewCategoryResp(&v.Product.Category),
 		SKUs:                 skus,
